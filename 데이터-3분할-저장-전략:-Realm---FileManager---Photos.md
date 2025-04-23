@@ -1,4 +1,4 @@
-### 📦 로컬 저장 방식의 분리 설계 – Realm + FileManager + Photos
+### 📦 데이터 3분할 저장 전략: Realm + FileManager + Photos
 
 **📌 문제 상황**  
 Guidro는 사용자가 직접 만든 가이드를 저장하고,  
